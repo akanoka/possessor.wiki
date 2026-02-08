@@ -1,23 +1,37 @@
 # 🎭 SkinRestorer Implementation
 
-Cette page détaille comment le mod **Possessor** interagit avec l'API de **SkinRestorer** pour permettre une usurpation d'identité visuelle parfaite lors de la possession d'un autre joueur ou d'un PNJ.
+This page details how the **Possessor** mod interacts with the **SkinRestorer** API to enable perfect visual identity theft when possessing another player or an NPC.
 
 ---
 
-## ⚙️ Fonctionnement Technique
+## ⚙️ Technical Overview
 
-L'implémentation repose sur un système d'écouteur d'événements (*Event Listener*). Lorsqu'une possession est validée :
-1. Le mod récupère l'UUID ou le nom de l'hôte ciblé.
-2. Une requête est envoyée à l'API **SkinRestorer** pour obtenir le skin associé.
-3. Le skin du "Possesseur" est mis à jour en temps réel sans nécessiter de reconnexion.
+The implementation relies on an **Event Listener** system. Once a possession is validated:
+1. The mod retrieves the UUID or name of the targeted host.
+2. A request is sent to the **SkinRestorer API** to fetch the associated skin.
+3. The "Possessor's" skin is updated in real-time without requiring a reconnection.
 
 ---
 
-## 🛠️ Configuration Requise
+## 🛠️ System Requirements
 
-Pour que l'implémentation fonctionne, assurez-vous d'avoir les éléments suivants installés sur votre serveur :
+For the implementation to work correctly, ensure the following are installed on your server:
 
-* **Mod SkinRestorer** (Version 2.5.0 ou supérieure recommandée).
-* **Possessor Mod** (Version la plus récente).
-* Un environnement **Forge** avec le bridge compatible.
+* **SkinRestorer Mod** (Version 2.5.0 or higher recommended).
+* **Possessor Mod** (Latest version).
+* A **Forge** environment with the compatible bridge.
 
+---
+
+## ⚠️ Common Issues (Troubleshooting)
+
+| Symptom | Probable Cause | Recommended Solution |
+| :--- | :--- | :--- |
+| **Skin remains unchanged** | SkinRestorer API not detected | Verify that the plugin/mod is correctly loaded in your logs. |
+| **Display Delay** | Mojang Server Latency | The change may take 1 to 3 seconds depending on the connection. |
+| **"Rate Limit" Error** | Too many frequent changes | Limit possession frequency (avoid "spamming" host swaps). |
+| **Black or Default Skin** | Invalid Host UUID | Ensure the host has a valid skin or use a default fallback skin. |
+
+---
+
+[⬅️ Back to Home](./)
