@@ -1,20 +1,20 @@
 # 🌑 Welcome to the Possessor Wiki!
 
-Bienvenue sur la documentation officielle du projet **Possessor**. Ce wiki est la ressource centrale pour comprendre, installer et maîtriser les mécaniques de possession et d'usurpation d'identité.
+Welcome to the official documentation for the **Possessor** project. This wiki is the central resource for understanding, installing, and mastering the mechanics of possession and identity theft.
 
 ---
 
-## 🧭 Navigation Rapide
+## 🧭 Quick Navigation
 
 ### 🎭 [SkinRestorer Implementation](./skinrestorer)
-La partie technique pour les administrateurs et développeurs.
-* Liaison avec l'API SkinRestorer.
-* Synchronisation visuelle des hôtes en multijoueur.
-* Résolution des problèmes d'affichage de skins.
+The technical section for administrators and developers.
+* Integration with the SkinRestorer API.
+* Visual host synchronization in multiplayer.
+* Troubleshooting skin display issues.
 
 ---
 
-## 📋 État du Projet
-- **Version actuelle :** v1.2.0
-- **Compatibilité :** Minecraft 1.20.1+ (Forge/Fabric)
-- **Dépendance requise :** SkinRestorer (pour l'usurpation visuelle)
+## 📋 Project Status
+- **Current Version:** v1.20.0
+- **Compatibility:** Minecraft 1.20.1+ (Forge/Fabric)
+- **Required Dependency:** SkinRestorer (for visual identity theft)
